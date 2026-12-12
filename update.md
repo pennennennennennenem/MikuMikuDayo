@@ -7,10 +7,17 @@
 - sample/Ocean追加
 - MCPクライアント例としてKaipopo追加
 
+
 ## version 1.50 (WIP)
+
+- MSVCビルドツール143→145へ移行
 
 ### MikuMikuDayo.exe
 - particle/water追加
+- レンダラのコントローラで設定されたskyboxの回転状態や露出補正を記録するためのRenconバッファ追加。ポストプロセスから参照可能
+
+### エフェクト
+- SubayaiのGIの計算時、誤差対策のためレイの発射地点を注目パッチ-カメラ間の距離に応じて少し浮かせるようにした
 
 
 ## version 1.41

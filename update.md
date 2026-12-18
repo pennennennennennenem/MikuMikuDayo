@@ -4,13 +4,22 @@
 
 - dayoファイルを作った後にモデルにモーフが追加された場合、0フレームにもキーの打たれていない状態になる？
 - MatDescTemplateで2Dテクスチャが定義されていない場合、3Dテクスチャが正しく参照されない？
-- sample/Ocean追加
 - MCPクライアント例としてKaipopo追加
 
 ## version 1.50 (WIP)
 
 ### MikuMikuDayo.exe
+
+### エフェクト
 - particle/water追加
+- sample/ocean_fft追加
+- dayorencon.pmx、「高速化」モーフ追加
+
+### よろずFX
+- FXSizeに式を使えるようにしたFXSizeExpr追加。FXTech::outputSizeをFXSizeExpr型に変更した。
+
+### その他
+- Expr.ixx、%演算子追加。両辺を整数値で解釈した後の剰余を返す
 
 
 ## version 1.41
